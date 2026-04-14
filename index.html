@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sporta zāles rezervācija</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Skolas projekts • 11. klase</p>
+      <h1>Sporta zāles rezervācija</h1>
+      <p class="lead">Vienkārša tīmekļa lietotne sporta zāles laiku rezervēšanai skolā.</p>
+    </div>
+  </header>
+
+  <main class="wrap grid">
+    <section class="card">
+      <h2>Jauna rezervācija</h2>
+      <form id="bookingForm">
+        <label>Vārds un uzvārds
+          <input type="text" id="name" required maxlength="40" placeholder="Piemēram, Romans Iglins" />
+        </label>
+
+        <label>Klase
+          <input type="text" id="className" required maxlength="10" placeholder="11.a" />
+        </label>
+
+        <label>Sporta veids
+          <select id="sport" required>
+            <option value="">Izvēlies sporta veidu</option>
+            <option>Basketbols</option>
+            <option>Volejbols</option>
+            <option>Florbols</option>
+            <option>Futbols</option>
+            <option>Vispārējā sagatavotība</option>
+          </select>
+        </label>
+
+        <label>Datums
+          <input type="date" id="date" required />
+        </label>
+
+        <label>Laiks
+          <select id="time" required>
+            <option value="">Izvēlies laiku</option>
+            <option>15:00-16:00</option>
+            <option>16:00-17:00</option>
+            <option>17:00-18:00</option>
+            <option>18:00-19:00</option>
+          </select>
+        </label>
+
+        <label>Zāle
+          <select id="hall" required>
+            <option value="">Izvēlies zāli</option>
+            <option>Lielā sporta zāle</option>
+            <option>Mazā sporta zāle</option>
+            <option>Trenažieru telpa</option>
+          </select>
+        </label>
+
+        <button type="submit">Saglabāt rezervāciju</button>
+        <p id="message" class="message"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Meklēšana un rezervāciju saraksts</h2>
+      <div class="filters">
+        <label>Filtrs pēc datuma
+          <input type="date" id="filterDate" />
+        </label>
+        <button id="clearFilter" class="secondary">Noņemt filtru</button>
+      </div>
+      <div id="stats" class="stats"></div>
+      <div id="bookingList" class="bookingList"></div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Projekta autors: Romans Iglins • HTML, CSS un JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
